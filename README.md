@@ -1,6 +1,6 @@
 #Note
 ```
-The backend is hosted on free render server i will stop working after 15 - 20 mins of inactive 
+The backend is hosted on free render server it will stop working after 15 - 20 mins of inactive 
 so i kindly request you to click this below link to start the backend server before using the frontend
 ```
 
