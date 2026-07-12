@@ -35,12 +35,39 @@ password : 222222
 
 ## Configuration
 
-To connect the frontend to the backend, you must configure the API URL:
-1. Create a file named `.env` in the root of this frontend folder (sibling to `package.json`).
-2. Add the following line:
-   ```env
-   EXPO_PUBLIC_API_URL=http://localhost:5000
-   ```
+To connect the frontend to the backend, create a file named `.env` in the root of this frontend folder (sibling to `package.json`).
+
+Inside the `.env` file, define **`EXPO_PUBLIC_API_URL`** based on how you are running the app:
+
+### 1. Running Locally on Web Browser
+If you are running the frontend locally in your web browser (`http://localhost:8081`) and the backend is running locally on port 5000:
+```env
+EXPO_PUBLIC_API_URL=http://localhost:5000
+```
+
+### 2. Running Locally on Physical Mobile Device (Wi-Fi)
+If you are running the app on a physical phone via **Expo Go**, a physical phone cannot connect to `localhost`. You must use your computer's local network IP address (both devices must be on the same Wi-Fi):
+```env
+EXPO_PUBLIC_API_URL=http://<YOUR_COMPUTER_IP>:5000
+```
+*Example:* `EXPO_PUBLIC_API_URL=http://192.168.0.103:5000`  
+*(To find your computer IP: on Windows, open command prompt and run `ipconfig`. Look for "IPv4 Address" under your Wi-Fi connection).*
+
+### 3. Running Locally on Physical Mobile Device (Tunnel)
+If your Wi-Fi router blocks local device connections, start an SSH tunnel (Pinggy) in a separate terminal:
+```bash
+ssh -p 443 -R0:localhost:5000 qr@a.pinggy.io
+```
+Then update your `.env` to point to the secure URL generated (e.g. `https://xxxx.run.pinggy-free.link`):
+```env
+EXPO_PUBLIC_API_URL=https://xxxx.run.pinggy-free.link
+```
+
+### 4. Running Production (Connected to Live Hosted Backend)
+If you want both your local Web and Mobile app to connect to your permanently hosted backend on Render:
+```env
+EXPO_PUBLIC_API_URL=https://chat-app-backend-95vt.onrender.com
+```
 
 ---
 
