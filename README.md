@@ -9,8 +9,8 @@ so i kindly request you to click this below link to start the backend server bef
 This is a real-time chat application frontend built with React Native and Expo. It supports running on both **Web** and **Mobile** (via the Expo Go app).
 
 #Live preview
- ```
 https://aashishjawalker.github.io/chat_app_frontend/
+ ```
 User ID : live1
 password : 111111
 User ID : live2
