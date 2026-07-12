@@ -3,6 +3,7 @@
 The backend is hosted on free render server it will stop working after 15 - 20 mins of inactive 
 so i kindly request you to click this below link to start the backend server before using the frontend
 ```
+https://chat-app-backend-95vt.onrender.com/health
 
 # Chat App Frontend (React Native / Expo)
 
